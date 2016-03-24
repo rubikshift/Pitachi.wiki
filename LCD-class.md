@@ -1,0 +1,107 @@
+# LCD class
+Pitachi provides LCD class, which allows you to use LCD with your Raspberry Pi.
+List of methods in LCD class (except initialization methods):
+* **write**
+* **center**
+* **go_to_second_line**
+* **clear**
+* **cursor_home**
+* **cursor_move_direction**
+* **enable_display_cursor**
+* **move_cursor_shift_display**
+* **set_interface_length**
+* **set_CGRAM_address**
+* **add_custom_character**
+* **print_custom_character**
+* **set_DDRAM_address**
+* **cmd**
+
+## write
+`def write(self, text, center = False)`
+
+This method allows you to print text on your LCD. As default text is not centered, to center text use:
+`write(text, True)`
+
+## center
+`def center(self, text)`
+
+Use this method to center text in a line of your display.
+
+## go_to_second_line
+`def go_to_second_line(self)`
+
+Use this method to simply go to second line of your display.
+
+## clear
+`def clear(self)`
+
+It clears the display.
+
+## cursor_home
+`def cursor_home(self)`
+
+This method moves cursor to home position.
+
+## cursor_move_direction
+`def cursor_move_direction(self, increment_decrement, cursor_shift_on_off)`
+
+This method sets up cursor move direction. You can also turn on or off cursor shift.
+
+## enable_display_cursor
+`def enable_display_cursor(self, display_on_off, cursor_on_off, cursor_blink_on_off)`
+
+This method turns on or off the display. You can also turn on or off cursor and cursor blinking.
+
+## move_cursor_shift_display
+`def move_cursor_shift_display(self, display_shift_on_off, cursor_left_right)`
+
+Sets cursor-move or display-shift, shift direction (left or right).
+
+##  set_interface_length
+`def set_interface_length(self, data_interface_8bit_4bit, one_two_line_display, character_font)`
+
+Method used only in initialization. It sets interface length, display lines and font.
+
+## set_CGRAM_address
+`def set_CGRAM_address(self, address)`
+
+Sets CGRAM address (a destination to write custom character). Arguments allowed: 
+* `settings['custom_character0']`
+* `settings['custom_character1']`
+* `settings['custom_character2']`
+* `settings['custom_character3']`
+* `settings['custom_character4']`
+* `settings['custom_character5']`
+* `settings['custom_character6']`
+* `settings['custom_character7']`
+
+## add_custom_character
+`def add_custom_character(self, character, address)`
+
+It sets CGRAM address and write a custom character in memory. Arguments allowed:
+* `settings['custom_character0']`
+* `settings['custom_character1']`
+* `settings['custom_character2']`
+* `settings['custom_character3']`
+* `settings['custom_character4']`
+* `settings['custom_character5']`
+* `settings['custom_character6']`
+* `settings['custom_character7']`
+
+## print_custom_character
+`def print_custom_character(self, address)`
+
+It prints custom character saved in given address in CGRAM. Arguments allowed:
+* `settings['custom_character0']`
+* `settings['custom_character1']`
+* `settings['custom_character2']`
+* `settings['custom_character3']`
+* `settings['custom_character4']`
+* `settings['custom_character5']`
+* `settings['custom_character6']`
+* `settings['custom_character7']`
+
+## set_DDRAM_address
+`def set_DDRAM_address(self, address)`
+
+Sets DDRAM address (a place where the character will be printed). 
