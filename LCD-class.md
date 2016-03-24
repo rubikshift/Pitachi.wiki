@@ -1,7 +1,7 @@
 # LCD class
 Pitachi provides LCD class, which allows you to use LCD with your Raspberry Pi.
 List of methods in LCD class (except initialization methods):
-* **write**
+* [write](https://github.com/rubikshift/Pitachi/wiki/LCD-class#write)
 * **center**
 * **go_to_second_line**
 * **clear**
