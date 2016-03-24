@@ -46,21 +46,45 @@ This method moves cursor to home position.
 `def cursor_move_direction(self, increment_decrement, cursor_shift_on_off)`
 
 This method sets up cursor move direction. You can also turn on or off cursor shift.
+Arguments:
+* `settings['increment']`
+* `settings['decrement']`
+* `settings['cursor_shift_on']`
+* `settings['cursor_shift_off']`
 
 ## enable_display_cursor
 `def enable_display_cursor(self, display_on_off, cursor_on_off, cursor_blink_on_off)`
 
 This method turns on or off the display. You can also turn on or off cursor and cursor blinking.
+Arguments:
+* `settings['display_on']`
+* `settings['display_off']`
+* `settings['cursor_on']`
+* `settings['cursor_off']`
+* `settings['cursor_blink_on']`
+* `settings['cursor_blink_off']`
 
 ## move_cursor_shift_display
 `def move_cursor_shift_display(self, display_shift_on_off, cursor_left_right)`
 
 Sets cursor-move or display-shift, shift direction (left or right).
+Arguments:
+* `settings['display_shift_on']`
+* `settings['display_shift_off']`
+* `settings['cursor_right']`
+* `settings['cursor_left']`
 
 ##  set_interface_length
 `def set_interface_length(self, data_interface_8bit_4bit, one_two_line_display, character_font)`
 
 Method used only in initialization. It sets interface length, display lines and font.
+Arguments:
+* `settings['8bit']`
+* `settings['4bit']`
+* `settings['two_lines']`
+* `settings['one_line']`
+* `settings['font_5x10']`
+* `settings['font_5x7']`
 
 ## set_CGRAM_address
 `def set_CGRAM_address(self, address)`
@@ -104,4 +128,11 @@ It prints custom character saved in given address in CGRAM. Arguments allowed:
 ## set_DDRAM_address
 `def set_DDRAM_address(self, address)`
 
-Sets DDRAM address (a place where the character will be printed). 
+Sets DDRAM address (a place where the character will be printed). Address should be in range: 0x00 - 0x0F of 0x40 - 0x4F
+
+## cmd
+`def cmd(self, bits, state)`
+
+Sends bits to LCD. There are to states:
+* `settings['command']`
+* `settings['data']`
