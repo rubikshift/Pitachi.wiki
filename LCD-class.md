@@ -2,19 +2,19 @@
 Pitachi provides LCD class, which allows you to use LCD with your Raspberry Pi.
 List of methods in LCD class (except initialization methods):
 * [write](https://github.com/rubikshift/Pitachi/wiki/LCD-class#write)
-* **center**
-* **go_to_second_line**
-* **clear**
-* **cursor_home**
-* **cursor_move_direction**
-* **enable_display_cursor**
-* **move_cursor_shift_display**
-* **set_interface_length**
-* **set_CGRAM_address**
-* **add_custom_character**
-* **print_custom_character**
-* **set_DDRAM_address**
-* **cmd**
+* [center](https://github.com/rubikshift/Pitachi/wiki/LCD-class#center)
+* [go_to_second_line](https://github.com/rubikshift/Pitachi/wiki/LCD-class#go_to_second_line)
+* [clear](https://github.com/rubikshift/Pitachi/wiki/LCD-class#clear)
+* [cursor_home](https://github.com/rubikshift/Pitachi/wiki/LCD-class#cursor_home)
+* [cursor_move_direction](https://github.com/rubikshift/Pitachi/wiki/LCD-class#cursor_move_direction)
+* [enable_display_cursor](https://github.com/rubikshift/Pitachi/wiki/LCD-class#enable_display_cursor)
+* [move_cursor_shift_display](https://github.com/rubikshift/Pitachi/wiki/LCD-class#move_cursor_shift_display)
+* [set_interface_length](https://github.com/rubikshift/Pitachi/wiki/LCD-class#set_interface_length)
+* [set_CGRAM_address](https://github.com/rubikshift/Pitachi/wiki/LCD-class#set_CGRAM_address)
+* [add_custom_character](https://github.com/rubikshift/Pitachi/wiki/LCD-class#add_custom_character)
+* [print_custom_character](https://github.com/rubikshift/Pitachi/wiki/LCD-class#print_custom_character)
+* [set_DDRAM_address](https://github.com/rubikshift/Pitachi/wiki/LCD-class#set_DDRAM_address)
+* [cmd](https://github.com/rubikshift/Pitachi/wiki/LCD-class#cmd)
 
 ## write
 `def write(self, text, center = False)`
