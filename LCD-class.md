@@ -136,7 +136,7 @@ Sets DDRAM address (a place where the character will be printed). Address should
 ## cmd
 `def cmd(self, bits, state)`
 
-Sends bits to LCD. There are to states:
+Sends bits to LCD. There are two states:
 * `settings['command']`
 * `settings['data']`
 
