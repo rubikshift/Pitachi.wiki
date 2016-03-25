@@ -4,6 +4,10 @@ Pitachi is easy to use python module, which allows you to use Hitachi HD44780 co
 # Getting started
 To use Pitachi you have to install [raspberry-gpio-python module](https://sourceforge.net/p/raspberry-gpio-python/) and import Pitachi in to your python script. Pitachi repository contains Pitachi_hello.py file, which is an example python script.
 
+#Overview
+* [LCD class](https://github.com/rubikshift/Pitachi/wiki/LCD-class)
+* [Custom Characters](https://github.com/rubikshift/Pitachi/wiki/Custom-characters)
+
 ## Setting up
 You can set up Pitachi, when you create an object of LCD class.
 
@@ -25,7 +29,3 @@ You can set up Pitachi, when you create an object of LCD class.
  * `lcd.settings['font_5x10']` - your display uses 5x10 font,
  * `lcd.settings['font_5x7']` - your display uses 5x7 font (used by default),
 7. DISPLAY_WIDTH - just type width of your display. For example: If your display is 40 characters wide, type 40. If your display is 16 character wide, you don't have to type anything, because 16 is default value.
-
-#Overview
-* [LCD class](https://github.com/rubikshift/Pitachi/wiki/LCD-class)
-* [Custom Characters](https://github.com/rubikshift/Pitachi/wiki/Custom-characters)
