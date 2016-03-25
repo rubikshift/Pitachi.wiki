@@ -6,6 +6,7 @@ To use Pitachi you have to install [raspberry-gpio-python module](https://source
 
 ## Setting up
 You can set up Pitachi, when you create an object of LCD class.
+
 `import Pitachi as lcd
 display = lcd.LCD(RS_PIN, E_PIN, D_PINS, INTERFACE_LENGTH, NUMBER_OF_LINES, FONT, DISPLAY_WIDTH)`
 
