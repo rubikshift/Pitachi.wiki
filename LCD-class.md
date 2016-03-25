@@ -1,5 +1,5 @@
 # LCD class
-Pitachi provides LCD class, which allows you to use LCD with your Raspberry Pi. All methods use predefined arguments. All arguments you can find in `setttings[]` python dictionary. Here you can fin a list of methods and their arguments:
+Pitachi provides LCD class, which allows you to use LCD with your Raspberry Pi. All methods use predefined arguments. All arguments you can find in `setttings[]` python dictionary. Here you can find a list of methods and their arguments:
 * [write](https://github.com/rubikshift/Pitachi/wiki/LCD-class#write)
 * [center](https://github.com/rubikshift/Pitachi/wiki/LCD-class#center)
 * [go_to_second_line](https://github.com/rubikshift/Pitachi/wiki/LCD-class#go_to_second_line)
