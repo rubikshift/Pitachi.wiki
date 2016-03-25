@@ -17,14 +17,14 @@ You can set up Pitachi, when you create an object of LCD class.
 3. D_PINS is a list of GPIO pins connected to D pins. Note that D_PINS should look like this: `D_PINS = [D7, D6, D5, D4, D3, D2, D1, D0]`.  If you use 4bit interface there is no need to connect pins D3, D2, D1, D0,
 4. INTERFACE_LENGTH allows only two values:
  * `lcd.settings['8bit']` - 8bit interface,
- * `lcd.settings['4bit']` - 4bit interface,
+ * `lcd.settings['4bit']` - 4bit interface (used by default),
 5. NUMBER_OF_LINES allows only two values:
  * `lcd.settings['one_line']` - your display has only one line,
- * `lcd.settings['two_lines']` - your display has two lines,
+ * `lcd.settings['two_lines']` - your display has two lines (used by default),
 6. FONT allows only two values:
  * `lcd.settings['font_5x10']` - your display uses 5x10 font,
- * `lcd.settings['font_5x7']` - your display uses 5x7 font,
-7. DISPLAY_WIDTH - just type width of your display. For example: if your display is 16 characters wide in a row, type 16.
+ * `lcd.settings['font_5x7']` - your display uses 5x7 font (used by default),
+7. DISPLAY_WIDTH - just type width of your display. For example: If your display is 40 characters wide, type 40. If your display is 16 character wide, you don't have to type anything, because 16 is default value.
 
 #Overview
 * [LCD class](https://github.com/rubikshift/Pitachi/wiki/LCD-class)
