@@ -16,6 +16,10 @@ List of methods in LCD class (except initialization methods):
 * [set_DDRAM_address](https://github.com/rubikshift/Pitachi/wiki/LCD-class#set_DDRAM_address)
 * [cmd](https://github.com/rubikshift/Pitachi/wiki/LCD-class#cmd)
 
+Dictionaries inside LCD class:
+* [init](https://github.com/rubikshift/Pitachi/wiki/LCD-class#init)
+* [pins](https://github.com/rubikshift/Pitachi/wiki/LCD-class#pins)
+
 ## write
 `def write(self, text, center = False)`
 
@@ -136,3 +140,17 @@ Sets DDRAM address (a place where the character will be printed). Address should
 Sends bits to LCD. There are to states:
 * `settings['command']`
 * `settings['data']`
+
+## init
+This is python dictionary inside LCD class. It contains:
+* module - 4bit or 8bit
+* lines - one line or two lines 
+* font - 5x10 font or 5x7 font
+* display width
+
+## pins
+This is python dictionary inside LCD class. It contains information about GPIO pins:
+* RS -  State pin
+* E - Enable pin
+* D - Data pins (Note that in Pitachi `D[0]` is D7 pin)
+Pitachi doesn't support RW pin, so you should connect RW pin to GND.
