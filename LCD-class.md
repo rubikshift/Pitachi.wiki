@@ -153,4 +153,5 @@ This is python dictionary inside LCD class. It contains information about GPIO p
 * RS -  State pin
 * E - Enable pin
 * D - Data pins (Note that in Pitachi `D[0]` is D7 pin)
+
 Pitachi doesn't support RW pin, so you should connect RW pin to GND.
