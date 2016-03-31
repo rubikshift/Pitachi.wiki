@@ -151,6 +151,6 @@ This is python dictionary inside LCD class. It contains:
 This is python dictionary inside LCD class. It contains information about GPIO pins:
 * RS -  State pin
 * E - Enable pin
-* D - data pins array. `D = [D0, D1, D2, D3, D4, D5, D6, D7]` in 8bit mode or `D = [D4, D5, D6, D7]` for 4bit mode.
+* D - data pins array. `D = [D0, D1, D2, D3, D4, D5, D6, D7]` in 8bit mode or `D = [D4, D5, D6, D7]` in 4bit mode.
 
 Pitachi doesn't support RW pin, so you should connect RW pin to GND.
