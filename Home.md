@@ -18,7 +18,7 @@ You can set up Pitachi, when you create an object of LCD class.
 ### Arguments of initialization
 1. RS_PIN is GPIO pin connected to RS pin,
 2. E_PIN is GPIO pin connected to E pin,
-3. D_PINS is a list of GPIO pins connected to D pins. Note that D_PINS should look like this: `D_PINS = [D7, D6, D5, D4, D3, D2, D1, D0]`.  If you use 4bit interface there is no need to connect pins D3, D2, D1, D0,
+3. D_PINS is a list of GPIO pins connected to D pins. Note that D_PINS should look like this: `D_PINS = [D0, D1, D2, D3, D4, D5, D6, D7]`.  If you use 4bit interface there is no need to connect pins D3, D2, D1, D0,
 4. INTERFACE_LENGTH allows only two values:
  * `lcd.settings['8bit']` - 8bit interface,
  * `lcd.settings['4bit']` - 4bit interface (used by default),
